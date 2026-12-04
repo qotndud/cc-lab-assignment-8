@@ -6,19 +6,19 @@
 
 :root {
   color-scheme: light;
-  --bg: #faf9f7;        /* paper */
-  --text: #1c1b1a;      /* ink */
-  --muted: #595959;     /* graphite */
-  --accent: #294c7a;    /* navy accent */
+  --bg: #faf9f7;       
+  --text: #1c1b1a;    
+  --muted: #595959;
+  --accent: #294c7a;
   --accent-soft: #1f3a5c;
   --card: #ffffff;
-  --border: #cccccc;    /* concrete */
-  --chip-bg: #ebebeb;   /* mist */
+  --border: #cccccc;
+  --chip-bg: #ebebeb;
   --chip-text: #294c7a;
   --focus: #1c1b1a;
 }
 
-/* Scroll progress: a thin accent line that fills as the page scrolls. */
+/* scroll */
 .scroll-progress {
   position: fixed;
   top: 0;
@@ -190,13 +190,12 @@ a:focus-visible {
   grid-column: 1 / -1;
 }
 
-/* The local p5 canvas is 400 × 400. Let CSS shrink it on small screens
-   instead of resizing the drawing (class 14 readme, Step 5, option A). */
+/* shrink the canvas on small screens */
 .sketch-holder canvas {
   display: block;
   width: 100%;
   max-width: 400px;
-  height: auto !important; /* p5 writes the height into a style attribute */
+  height: auto !important;
   margin: 0.25rem auto 1.5rem;
   border-radius: 8px;
 }
@@ -249,6 +248,7 @@ a:focus-visible {
   }
 }
 
+/* reduced motion */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

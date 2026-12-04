@@ -1,9 +1,4 @@
-/* Inline p5 sketches for the portfolio home page.
-   Instance mode: each sketch gets its own private p5 copy, so several
-   canvases can live on one page without their setup()/draw() colliding.
-   See the class 14 readme, Step 8. */
-
-// Project 1 — Locating Space, Locating Place
+// assignment one
 const locatingSpace = (p) => {
   p.setup = () => {
     p.createCanvas(400, 400);
@@ -11,7 +6,7 @@ const locatingSpace = (p) => {
     p.describe(
       "A dim room with a shelf of colorful books, a desk, a chair, a hanging lamp, and climbing vines."
     );
-    p.noLoop(); // the scene is a still drawing, so render it once
+    p.noLoop();
   };
 
   p.draw = () => {
@@ -159,5 +154,5 @@ const locatingSpace = (p) => {
   };
 };
 
-// Start each sketch inside its own div (no # in the id).
+
 new p5(locatingSpace, "sketch-locating-space");
