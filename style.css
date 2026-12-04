@@ -190,17 +190,14 @@ a:focus-visible {
   grid-column: 1 / -1;
 }
 
-/* The local p5 canvas is 400 × 400, so size the frame to the artwork
-   instead of letting it grow: 400px wide, square, and never wider
-   than the card on small screens. */
-.sketch-embed {
+/* The local p5 canvas is 400 × 400. Let CSS shrink it on small screens
+   instead of resizing the drawing (class 14 readme, Step 5, option A). */
+.sketch-holder canvas {
   display: block;
   width: 100%;
   max-width: 400px;
-  aspect-ratio: 1 / 1;
+  height: auto !important; /* p5 writes the height into a style attribute */
   margin: 0.25rem auto 1.5rem;
-  background-color: transparent;
-  border: 0;
   border-radius: 8px;
 }
 
